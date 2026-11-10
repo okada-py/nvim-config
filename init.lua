@@ -663,6 +663,9 @@ later(function()
     'vim',
     'vimdoc',
     'python',
+    'javascript',
+    'typescript',
+    'tsx',
   })
 
   create_autocmd('FileType', {
@@ -671,6 +674,10 @@ later(function()
       'vim',
       'vimdoc',
       'python',
+      'javascript',
+      'typescript',
+      -- .tsx のファイルタイプ名（パーサー名は tsx）
+      'typescriptreact',
     },
     callback = function(args)
       pcall(vim.treesitter.start, args.buf)
