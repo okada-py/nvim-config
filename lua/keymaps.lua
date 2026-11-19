@@ -87,9 +87,10 @@ map('i', '<s-tab>', function()
 end, { expr = true, desc = 'Previous item / dedent' })
 
 -- Enter: 候補を選んでいれば確定、選んでいなければ候補を閉じて改行
+-- 候補が出ていないときは mini.pairs の改行({} の間なら閉じ括弧を次の行へ送る)
 map('i', '<cr>', function()
   if vim.fn.pumvisible() == 0 then
-    return '<cr>'
+    return MiniPairs and MiniPairs.cr() or '<cr>'
   end
   return vim.fn.complete_info({ 'selected' }).selected ~= -1 and '<c-y>' or '<c-y><cr>'
 end, { expr = true, desc = 'Accept item / newline' })

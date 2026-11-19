@@ -24,6 +24,7 @@ require('plugins.indentscope') -- ブロックの縦線
 
 -- 編集・操作
 require('plugins.completion') -- 補完(mini.completion + mini.fuzzy)
+require('plugins.pairs')      -- 括弧の自動入力(mini.pairs)
 require('plugins.pick')       -- あいまい検索(mini.pick)
 require('plugins.files')      -- ファイルエクスプローラ(mini.files)
 require('plugins.treesitter') -- 構文ハイライト(nvim-treesitter)
