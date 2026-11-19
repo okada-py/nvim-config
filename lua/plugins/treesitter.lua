@@ -26,4 +26,12 @@ MiniDeps.later(function()
     end,
     desc = 'Start treesitter highlighting',
   })
+
+  -- 遅延読み込み(later)なので、`nvim foo.py` のように起動時に開いたファイルは
+  -- 上の FileType より先に開かれている。そのぶんをここで有効にする
+  for _, buf in ipairs(vim.api.nvim_list_bufs()) do
+    if vim.api.nvim_buf_is_loaded(buf) and vim.tbl_contains(filetypes, vim.bo[buf].filetype) then
+      pcall(vim.treesitter.start, buf)
+    end
+  end
 end)
