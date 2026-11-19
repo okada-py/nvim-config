@@ -1,5 +1,5 @@
 -- 読み込み順だけを書くファイル。中身は lua/ 以下に置く
--- 起動: NVIM_APPNAME=nvim-new nvim
+-- 起動: nvim
 
 vim.loader.enable()
 

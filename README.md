@@ -1,9 +1,9 @@
-# nvim-new
+# nvim-config
 
-大西配列 + 右手逆T字(r/tns)移動を前提に一から書き直している Neovim 設定。
-旧設定(`~/.config/nvim`)と並行運用し、困らなくなったら入れ替える。
+大西配列 + 右手逆T字(r/tns)移動を前提に一から書き直した Neovim 設定。
+2026-11-19 に旧設定と入れ替えて正式版にした。
 
-起動: `NVIM_APPNAME=nvim-new nvim`
+起動: `nvim`(旧設定は `~/.config/nvim-old`。試すなら `NVIM_APPNAME=nvim-old nvim`)
 
 ## 構成
 
@@ -27,6 +27,6 @@ after/ftplugin/   … 言語ごとの設定(python: インデント4)
 ## 段階
 
 1. 骨組み: 基本設定・移動(右手逆T)・IME・クリップボード(プラグインなし) ✓
-2. 必須: mini.deps / LSP / treesitter / 補完 / pick・files ✓ ← いまここ
-3. 必要になったら追加
-4. `nvim` と入れ替え(旧設定は git に残す)
+2. 必須: mini.deps / LSP / treesitter / 補完 / pick・files ✓
+3. 必要になったら追加 ✓(見た目・括弧・x など)
+4. `nvim` と入れ替え ✓
