@@ -3,7 +3,7 @@
 大西配列 + 右手逆T字(r/tns)移動を前提に一から書き直した Neovim 設定。
 2026-11-19 に旧設定と入れ替えて正式版にした。
 
-起動: `nvim`(旧設定は `~/.config/nvim-old`。試すなら `NVIM_APPNAME=nvim-old nvim`)
+起動: `nvim`(旧設定は GitHub の `old` ブランチに残してある)
 
 ## 構成
 
@@ -15,6 +15,7 @@ lua/autocmds.lua  … 自動処理
 lua/plugins/      … プラグイン1機能 = 1ファイル(init.lua が読み込み口)
 lua/lsp/          … LSP 設定(サーバー1つ = 1ファイル)
 after/ftplugin/   … 言語ごとの設定(python: インデント4)
+docs/             … メモ(commands.md: 忘れがちなコマンド / config-map.md: 旧設定の全体マップ)
 ```
 
 ## ルール
